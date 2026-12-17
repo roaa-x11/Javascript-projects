@@ -1,0 +1,1 @@
+Welcome to my JavaScript practice page! Here you can find the projects I built while learning JavaScript, including DOM manipulation, event handling, functions, arrays, and small interactive apps like calculators and to-do lists. Each project helps me understand how to make web pages dynamic and interactive
